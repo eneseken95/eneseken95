@@ -4,13 +4,13 @@
   <a href="https://www.linkedin.com/in/enes-eken-68404b287/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin">
   </a>
-  <a href="https://instagram.com/eneseken0" target="_blank">
+  <a href="https://www.instagram.com/eneseken.dev" target="_blank">
     <img alt="Instagram" src="https://img.shields.io/badge/Instagram-Follow-blue?style=flat-square&logo=instagram">
   </a>
-  <a href="https://x.com/eneseken95" target="_blank">
+  <a href="https://x.com/eneseken_dev" target="_blank">
     <img alt="X" src="https://img.shields.io/badge/Twitter-Follow-blue?style=flat-square&logo=x">
   </a>
-  <a href="https://www.reddit.com/user/EnesEken75/" target="_blank">
+  <a href="https://www.reddit.com/user/eneseken0" target="_blank">
     <img alt="Reddit" src="https://img.shields.io/badge/Reddit-Follow-blue?style=flat-square&logo=reddit&logoColor=white">
   </a>
 </p>
